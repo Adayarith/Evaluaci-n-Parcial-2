@@ -94,7 +94,6 @@ fun registrarPuntos(
     }
 
     puntos[indice] += nuevosPuntos
-
     println("Puntos registrados correctamente")
 }
 
@@ -104,7 +103,6 @@ fun consultarParticipante(
 ) {
     print("Ingrese nombre del participante: ")
     val nombre = readln()
-
     val indice = participantes.indexOf(nombre)
 
     if (indice == -1) {
@@ -117,7 +115,6 @@ fun consultarParticipante(
     println("\n=== INFORMACIÓN ===")
     println("Nombre: ${participantes[indice]}")
     println("Puntos: $totalPuntos")
-    println("Categoría: ${obtenerCategoria(totalPuntos)}")
 }
 
 fun mostrarEstadisticas(
@@ -158,7 +155,6 @@ fun mostrarEstadisticas(
     println("Total puntos del torneo: $totalPuntos")
     println("Promedio de puntos: $promedio")
     println("Mayor puntaje: ${participantes[indiceMax]} ($maxPuntos)")
-    println("Menor puntaje: ${participantes[indiceMin]} ($minPuntos)")
 
     println("\nParticipantes por categoría:")
     println("Leyenda: $leyenda")
@@ -167,11 +163,4 @@ fun mostrarEstadisticas(
     println("Novato: $novato")
 }
 
-fun obtenerCategoria(puntos: Int): String {
-    return when {
-        puntos >= 1000 -> "Leyenda"
-        puntos >= 500 -> "Experto"
-        puntos >= 200 -> "Competidor"
-        else -> "Novato"
-    }
 }
