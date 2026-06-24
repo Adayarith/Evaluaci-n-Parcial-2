@@ -94,6 +94,7 @@ fun registrarPuntos(
     }
 
     puntos[indice] += nuevosPuntos
+
     println("Puntos registrados correctamente")
 }
 
@@ -103,6 +104,7 @@ fun consultarParticipante(
 ) {
     print("Ingrese nombre del participante: ")
     val nombre = readln()
+
     val indice = participantes.indexOf(nombre)
 
     if (indice == -1) {
@@ -155,6 +157,7 @@ fun mostrarEstadisticas(
     println("Total puntos del torneo: $totalPuntos")
     println("Promedio de puntos: $promedio")
     println("Mayor puntaje: ${participantes[indiceMax]} ($maxPuntos)")
+    println("Menor puntaje: ${participantes[indiceMin]} ($minPuntos)")
 
     println("\nParticipantes por categoría:")
     println("Leyenda: $leyenda")
@@ -162,5 +165,6 @@ fun mostrarEstadisticas(
     println("Competidor: $competidor")
     println("Novato: $novato")
 }
+
 
 }
